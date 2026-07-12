@@ -1,5 +1,5 @@
-#1
-#gpu-burn
+#2
+#gpu-burn-log
 
 # sudo apt-get update
 # sudo apt-get install -y cuda-toolkit-13-0
