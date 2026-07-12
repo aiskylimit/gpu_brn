@@ -8,4 +8,4 @@
 screen -ls
 
 #pkill -f gpu_burn 2>/dev/null || true
-#2
+#3
